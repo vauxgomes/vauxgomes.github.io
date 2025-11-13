@@ -1,73 +1,75 @@
-# React + TypeScript + Vite
+# Vaux Gomes - Portfólio Pessoal
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Bem-vindo ao repositório do meu portfólio pessoal e currículo online! Este projeto é uma representação interativa da minha experiência profissional, habilidades e conquistas como Desenvolvedor de Software Sênior.
 
-Currently, two official plugins are available:
+## ✨ Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-   **Design Responsivo**: O layout se adapta perfeitamente a diferentes tamanhos de tela (desktop, tablet, mobile).
+-   **Navegação Suave**: Links de navegação que rolam suavemente para as seções correspondentes da página.
+-   **Seções Detalhadas**:
+    -   **Hero**: Introdução e título profissional.
+    -   **Key Achievements**: Destaque para as principais conquistas com métricas e tecnologias enfatizadas.
+    -   **Currently**: Descrição do cargo atual e tecnologias em uso.
+    -   **Soft Skills**: Habilidades interpessoais destacadas.
+    -   **Hard Skills**: Lista de competências técnicas.
+    -   **Work History**: Seção dedicada à experiência profissional (componente `WorkSection`).
+    -   **Contact**: Seção para agendamento de reuniões (componente `MeetingScheduler`).
+-   **Componentização**: Código organizado em componentes reutilizáveis para facilitar a manutenção e escalabilidade.
 
-## React Compiler
+## 🚀 Tecnologias Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+-   **React**: Biblioteca JavaScript para construção de interfaces de usuário.
+-   **TypeScript**: Superset do JavaScript que adiciona tipagem estática.
+-   **Vite**: Ferramenta de build rápida para desenvolvimento frontend.
+-   **Tailwind CSS**: Framework CSS utilitário para estilização rápida e responsiva.
+-   **Radix UI**: Primitivas de componentes para construir sistemas de design de alta qualidade (utilizado no `DropdownMenu`).
+-   **Lucide React**: Biblioteca de ícones.
+-   **gh-pages**: Para deploy fácil no GitHub Pages.
 
-## Expanding the ESLint configuration
+## ⚙️ Como Rodar Localmente
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Siga os passos abaixo para configurar e executar o projeto em sua máquina local:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+1.  **Clone o repositório:**
+    ```bash
+    git clone https://github.com/vauxgomes/vauxgomes.github.io.git
+    cd vauxgomes.github.io
+    ```
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+2.  **Instale as dependências:**
+    ```bash
+    npm install
+    # ou yarn install
+    ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3.  **Inicie o servidor de desenvolvimento:**
+    ```bash
+    npm run dev
+    # ou yarn dev
+    ```
+    O aplicativo estará disponível em `http://localhost:5173` (ou outra porta disponível).
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🌐 Deploy no GitHub Pages
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Este projeto está configurado para ser publicado automaticamente no GitHub Pages.
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1.  Certifique-se de que todas as suas alterações estão commitadas e no branch principal (`main`).
+2.  Execute o script de deploy:
+    ```bash
+    npm run deploy
+    # ou yarn deploy
+    ```
+    Este comando irá construir o projeto e enviá-lo para a branch `gh-pages`, que é usada pelo GitHub Pages.
+
+O site estará disponível em `https://vauxgomes.github.io/` após o deploy ser concluído e o GitHub Pages processar as alterações (o que pode levar alguns minutos).
+
+## 🤝 Contato
+
+Sinta-se à vontade para entrar em contato através da seção "Contact" no próprio site ou pelos links abaixo:
+
+-   LinkedIn
+-   GitHub
+
+---
+
+© 2025 Vaux Gomes. Todos os direitos reservados.
