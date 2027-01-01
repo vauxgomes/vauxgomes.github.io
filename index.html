@@ -1,13 +1,470 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>vauxgomes.github.io</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vaux Gomes — Senior Software Engineer</title>
+  <meta name="description" content="Vaux Gomes — Senior Software Engineer with 9+ years of experience building scalable backend systems and reactive frontend applications." />
+
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['JetBrains Mono', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="bg-white text-neutral-900 font-sans antialiased selection:bg-neutral-900 selection:text-white">
+
+  <!-- Minimal Sticky Navigation -->
+  <header class="sticky top-0 z-50 bg-white/85 backdrop-blur-md border-b border-neutral-200/80">
+    <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
+      <!-- Brand / Handle -->
+      <a href="#" class="font-mono text-sm font-medium tracking-tight text-neutral-900 hover:text-neutral-600 transition-colors">
+        vauxgomes
+      </a>
+
+      <!-- Navigation Links & Primary CTA -->
+      <nav class="flex items-center gap-5 sm:gap-7" aria-label="Primary Navigation">
+        <a href="#currently" class="hidden sm:inline-block text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
+          Currently
+        </a>
+        <a href="#achievements" class="hidden sm:inline-block text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
+          Achievements
+        </a>
+        <a href="#skills" class="hidden sm:inline-block text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
+          Skills
+        </a>
+        <a href="#repositories" class="hidden sm:inline-block text-sm text-neutral-600 hover:text-neutral-900 transition-colors">
+          Repositories
+        </a>
+        <a
+          href="https://github.com/vauxgomes"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="inline-flex items-center gap-2 rounded-full bg-neutral-900 px-4 py-2 text-xs sm:text-sm font-medium text-white hover:bg-neutral-800 transition-colors"
+        >
+          <span>GitHub</span>
+          <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="max-w-4xl mx-auto px-6">
+
+    <!-- Hero Section -->
+    <section class="pt-20 pb-20 sm:pt-28 sm:pb-24 text-center flex flex-col items-center">
+      <!-- Subtle Status Pill -->
+      <div class="inline-flex items-center gap-2.5 rounded-full border border-neutral-200 bg-neutral-50 px-3.5 py-1.5 mb-8">
+        <span class="relative flex h-2 w-2">
+          <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+          <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
+        </span>
+        <span class="font-mono text-xs text-neutral-600 tracking-tight">
+          Senior Software Engineer · 9+ Years
+        </span>
+      </div>
+
+      <!-- Main Heading -->
+      <h1 class="text-4xl sm:text-6xl font-bold tracking-tight text-neutral-900 mb-6">
+        Vaux Gomes
+      </h1>
+
+      <!-- Subheadline -->
+      <p class="text-base sm:text-lg text-neutral-600 leading-relaxed max-w-2xl mb-10">
+        Senior Software Engineer with 9+ years of experience across strategy and management consulting, telecommunications, and education. Focused on delivering high-quality solutions that generate measurable value and outstanding results.
+      </p>
+
+      <!-- Action Row -->
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3 w-full sm:w-auto">
+        <a
+          href="https://www.linkedin.com/in/vauxgomes/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full bg-[#0A66C2] px-6 py-3 text-sm font-medium text-white hover:bg-[#004182] transition-colors"
+        >
+          <span>View LinkedIn</span>
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M7 17L17 7" />
+            <path d="M7 7h10v10" />
+          </svg>
+        </a>
+        <a
+          href="#achievements"
+          class="w-full sm:w-auto inline-flex items-center justify-center gap-2 rounded-full border border-neutral-300 bg-white px-6 py-3 text-sm font-medium text-neutral-900 hover:bg-neutral-50 transition-colors"
+        >
+          <span>Key Achievements</span>
+          <svg class="w-4 h-4 text-neutral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14" />
+            <path d="m19 12-7 7-7-7" />
+          </svg>
+        </a>
+      </div>
+    </section>
+
+    <!-- Currently Section -->
+    <section id="currently" class="scroll-mt-24 pb-20 sm:pb-24">
+      <div class="rounded-2xl border border-neutral-200 bg-neutral-50/50 p-6 sm:p-8">
+        <div class="flex items-center gap-2 mb-3">
+          <svg class="w-4 h-4 text-neutral-500" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+          </svg>
+          <span class="font-mono text-xs font-medium uppercase tracking-wider text-neutral-500">
+            Currently
+          </span>
+        </div>
+
+        <h2 class="text-xl sm:text-2xl font-semibold tracking-tight text-neutral-900 mb-3">
+          Senior Software Engineer at Transcenda
+        </h2>
+
+        <p class="text-sm sm:text-base text-neutral-600 leading-relaxed max-w-3xl mb-6">
+          Specialized in developing modern and scalable full-stack technologies with React (TypeScript), Dart, MySQL, Docker, GitHub Actions, and AWS.
+        </p>
+
+        <!-- Current Stack Pills -->
+        <div class="flex flex-wrap gap-2">
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-white text-neutral-800 border border-neutral-200">React</span>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-white text-neutral-800 border border-neutral-200">TypeScript</span>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-white text-neutral-800 border border-neutral-200">Dart</span>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-white text-neutral-800 border border-neutral-200">MySQL</span>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-white text-neutral-800 border border-neutral-200">Docker</span>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-white text-neutral-800 border border-neutral-200">GitHub Actions</span>
+          <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-white text-neutral-800 border border-neutral-200">AWS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key Achievements Section -->
+    <section id="achievements" class="scroll-mt-24 pb-20 sm:pb-24">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-900 mb-2">
+          Key Achievements
+        </h2>
+        <p class="text-sm sm:text-base text-neutral-500">
+          Selected engineering outcomes with measurable impact on performance, reliability, and operations.
+        </p>
+      </div>
+
+      <!-- 2-Column Responsive Grid -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+        <!-- Achievement Card 1 -->
+        <article class="rounded-2xl border border-neutral-200 bg-white p-6 hover:border-neutral-400 transition-colors flex flex-col justify-between">
+          <div>
+            <div class="mb-4">
+              <div class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900">
+                -80%
+              </div>
+              <div class="font-mono text-xs text-neutral-500 mt-1">
+                Schedule building time (10 → 2 days)
+              </div>
+            </div>
+            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+              Reduced schedule building time by showing professors, class locations, and course schedule conflicts in real time across several school branches through a drag-and-drop web application.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-neutral-100">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Node.js</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Express</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Knex</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">PostgreSQL</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Docker</span>
+          </div>
+        </article>
+
+        <!-- Achievement Card 2 -->
+        <article class="rounded-2xl border border-neutral-200 bg-white p-6 hover:border-neutral-400 transition-colors flex flex-col justify-between">
+          <div>
+            <div class="mb-4">
+              <div class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900">
+                -70%
+              </div>
+              <div class="font-mono text-xs text-neutral-500 mt-1">
+                Query latency (1s → ~300ms)
+              </div>
+            </div>
+            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+              Decreased estimated time for consulting fiber cable connections after rerouting or cuts on a cabling management app by constructing a tree-like structure to track internet signals through multiple routes.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-neutral-100">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Java</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Spring Boot</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Hibernate</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">PostgreSQL</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">AWS Lambda</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Kafka</span>
+          </div>
+        </article>
+
+        <!-- Achievement Card 3 -->
+        <article class="rounded-2xl border border-neutral-200 bg-white p-6 hover:border-neutral-400 transition-colors flex flex-col justify-between">
+          <div>
+            <div class="mb-4">
+              <div class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900">
+                -10%
+              </div>
+              <div class="font-mono text-xs text-neutral-500 mt-1">
+                Critical production bugs (10 → 9)
+              </div>
+            </div>
+            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+              Cut the rate of critical bugs reaching production by actively promoting and ensuring the team's adherence to good coding practices and pair review.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-neutral-100">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Clean Code</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Pair Review</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Best Practices</span>
+          </div>
+        </article>
+
+        <!-- Achievement Card 4 -->
+        <article class="rounded-2xl border border-neutral-200 bg-white p-6 hover:border-neutral-400 transition-colors flex flex-col justify-between">
+          <div>
+            <div class="mb-4">
+              <div class="text-3xl sm:text-4xl font-bold tracking-tight text-neutral-900">
+                Automated
+              </div>
+              <div class="font-mono text-xs text-neutral-500 mt-1">
+                Environmental license management
+              </div>
+            </div>
+            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+              Designed and built a management app for environmental licenses contract renewal, enabling automated email alerts, data organization, role assignment, and renewal process control.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-neutral-100">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Node.js</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Express</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Knex</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">PostgreSQL</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Docker</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">AWS EC2</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">AWS S3</span>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Hard Skills / Technical Stack Section -->
+    <section id="skills" class="scroll-mt-24 pb-20 sm:pb-24">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-900 mb-2">
+          Technical Stack
+        </h2>
+        <p class="text-sm sm:text-base text-neutral-500">
+          Languages, frameworks, databases, cloud infrastructure, and engineering practices.
+        </p>
+      </div>
+
+      <div class="divide-y divide-neutral-200 border-t border-b border-neutral-200">
+        <!-- Proficient Group -->
+        <div class="py-8 grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
+          <div class="md:col-span-1">
+            <h3 class="font-mono text-xs font-medium uppercase tracking-wider text-neutral-500">
+              Proficient
+            </h3>
+          </div>
+          <div class="md:col-span-3 flex flex-wrap gap-2">
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Node.js</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">TypeScript</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">JavaScript</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Express</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Knex</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Mongoose</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Prisma ORM</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">PostgreSQL</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">MySQL</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">SQLite</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">MongoDB</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Dart</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Git</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Shell Scripting</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Docker</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">AWS S3</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">AWS EC2</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">CI/CD</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">SOLID</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Clean Code</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Clean Architecture</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Scrum</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Kanban</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Jira</span>
+          </div>
+        </div>
+
+        <!-- Intermediate Group -->
+        <div class="py-8 grid grid-cols-1 md:grid-cols-4 gap-4 md:gap-8">
+          <div class="md:col-span-1">
+            <h3 class="font-mono text-xs font-medium uppercase tracking-wider text-neutral-500">
+              Intermediate
+            </h3>
+          </div>
+          <div class="md:col-span-3 flex flex-wrap gap-2">
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">AdonisJS</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Spring Boot</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Hibernate</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">WebSocket</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">Next.js</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">AWS ECS</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">AWS Lambda</span>
+            <span class="font-mono text-xs px-3 py-1.5 rounded-full bg-neutral-100 text-neutral-800 border border-neutral-200/80">API Gateway</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Soft Skills / Working Style Section -->
+    <section class="pb-20 sm:pb-24">
+      <div class="max-w-3xl">
+        <span class="font-mono text-xs font-medium uppercase tracking-wider text-neutral-500 block mb-4">
+          Working Style
+        </span>
+        <p class="text-lg sm:text-xl text-neutral-800 leading-relaxed font-normal tracking-tight">
+          Usually described by co-workers as a very proactive team player, focused on achieving impactful results, with strong communication and problem-solving skills, and the ability to thrive in fast-paced environments.
+        </p>
+      </div>
+    </section>
+
+    <!-- GitHub Repositories Section -->
+    <section id="repositories" class="scroll-mt-24 pb-20 sm:pb-24">
+      <div class="mb-10">
+        <h2 class="text-2xl sm:text-3xl font-bold tracking-tight text-neutral-900 mb-2">
+          GitHub Repositories
+        </h2>
+        <p class="text-sm sm:text-base text-neutral-500">
+          Open source machine learning projects focused on rule-based classification.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <a
+          href="https://github.com/vauxgomes/lad"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group rounded-2xl border border-neutral-200 bg-white p-6 hover:border-neutral-400 transition-colors flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="font-mono text-base font-medium tracking-tight text-neutral-900">lad</h3>
+              <svg class="w-4 h-4 shrink-0 text-neutral-400 group-hover:text-neutral-900 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </div>
+            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+              Open source implementation of the Logical Analysis of Data (LAD) algorithm, a rule-based classifier with human-readable patterns and a scikit-learn style API.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-neutral-100">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Python</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">scikit-learn</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Machine Learning</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/vauxgomes/lad-weka"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group rounded-2xl border border-neutral-200 bg-white p-6 hover:border-neutral-400 transition-colors flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="font-mono text-base font-medium tracking-tight text-neutral-900">lad-weka</h3>
+              <svg class="w-4 h-4 shrink-0 text-neutral-400 group-hover:text-neutral-900 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </div>
+            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+              Reference implementation of LAD as a WEKA classifier: free, portable, and independent of third-party solvers.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-neutral-100">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Java</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">WEKA</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Machine Learning</span>
+          </div>
+        </a>
+
+        <a
+          href="https://github.com/vauxgomes/black"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="group rounded-2xl border border-neutral-200 bg-white p-6 hover:border-neutral-400 transition-colors flex flex-col justify-between"
+        >
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-3">
+              <h3 class="font-mono text-base font-medium tracking-tight text-neutral-900">black</h3>
+              <svg class="w-4 h-4 shrink-0 text-neutral-400 group-hover:text-neutral-900 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7 17L17 7" />
+                <path d="M7 7h10v10" />
+              </svg>
+            </div>
+            <p class="text-sm text-neutral-600 leading-relaxed mb-6">
+              Boosted Lazy Associative Classifier of K rules (BLACk), combining lazy rule-based classification with boosting.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-1.5 pt-4 border-t border-neutral-100">
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Python</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Shell</span>
+            <span class="font-mono text-[11px] px-2.5 py-1 rounded-full bg-neutral-100 text-neutral-700">Machine Learning</span>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Minimal Footer -->
+  <footer class="border-t border-neutral-200">
+    <div class="max-w-4xl mx-auto px-6 py-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-neutral-500">
+      <div>
+        &copy; 2026 Vaux Gomes
+      </div>
+      <div class="flex items-center gap-6">
+        <a
+          href="https://github.com/vauxgomes"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-neutral-900 transition-colors"
+        >
+          GitHub
+        </a>
+        <a
+          href="https://www.linkedin.com/in/vauxgomes/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-neutral-900 transition-colors"
+        >
+          LinkedIn
+        </a>
+      </div>
+    </div>
+  </footer>
+
+</body>
 </html>
